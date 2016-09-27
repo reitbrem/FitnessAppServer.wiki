@@ -8,4 +8,6 @@ Was wird in C#, Java, Android programmiert...
 ## Zuteilung
 Wer macht was...
 
-##Datenbankmodell
+## Datenbankmodell
+(Hier Bild einfügen)
+![test](https://github.com/unicorn.png)
