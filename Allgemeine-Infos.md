@@ -4,10 +4,10 @@ Verwaltung sportlicher Aktivitäten mit Hilfe einer C# Desktop App, welche die D
 
 ## Programmierung
 Was wird in C#, Java, Android programmiert...
+Es wird eine Smartphone-App und eine Desktop-Anwendung geben. Die App wird natürlich mit Android programmiert und die Anwendung für den Desktop mit C#. (Java missing)
 
-## Zuteilung
+## Teilsysteme und Zuteilung
 Wer macht was...
 
-## Datenbankmodell
+## Datenbankmodell/Architektur
 (Hier Bild einfügen)
-![test](https://github.com/unicorn.png)
