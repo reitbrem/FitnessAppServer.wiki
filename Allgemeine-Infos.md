@@ -1,14 +1,15 @@
 # Fitness App
 
-Verwaltung sportlicher Aktivitäten mit Hilfe einer C# Desktop App, welche die Daten in eine Oracle Datenbank speichert. Einige Features können über die Android-App angewendet werden, wie z.B. Zeitmessung der Übung, Laufstrecken Trecking und vieles mehr.
+Verwaltung sportlicher Aktivitäten mit Hilfe einer Desktop App. Einige Features können über die Smartphone-App angewendet werden, wie z.B. Zeitmessung der Übung, Laufstrecken Tracking und vieles mehr.
 
 ## Programmierung
-Was wird in C#, Java, Android programmiert...  
-(Java missing)   
-Es wird eine Smartphone-App und eine Desktop-Anwendung geben. Die App wird natürlich mit Android programmiert und die Anwendung für den Desktop mit C#.
+Die App wird mit Java programmiert und die Anwendung für den Desktop mit C#.
 
 ## Teilsysteme und Zuteilung
-Wer macht was...
+Teilsysteme:
+C#: Desktop-App (Burger, Klauss)
+Java: Smartphone-App (Pederiva, Reitbrecht)
+SQL: Datenbank (Burger, Klauss)
 
 ## Datenbankmodell/Architektur
 (Hier Bild einfügen)
