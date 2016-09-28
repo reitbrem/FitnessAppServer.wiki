@@ -3,13 +3,10 @@
 Verwaltung sportlicher Aktivitäten mit Hilfe einer Desktop App. Einige Features können über die Smartphone-App angewendet werden, wie z.B. Zeitmessung der Übung, Laufstrecken Tracking und vieles mehr.
 
 ## Programmierung
-Die App wird mit Java programmiert und die Anwendung für den Desktop mit C#.
+Die Smartphone-App wird mit Java für das Betriebssystem Android und die Anwendung für den Desktop mit C# programmiert.
 
 ## Teilsysteme und Zuteilung
-Teilsysteme:
-C#: Desktop-App (Burger, Klauss)
-Java: Smartphone-App (Pederiva, Reitbrecht)
-SQL: Datenbank (Burger, Klauss)
+Es wird drei Teilsysteme geben: Die Desktop-App, die Smartphone-App und die Datenbank. Hauptverantwortliche für Datenbank und Desktop-Anwendung wird Burger und Klauss sein, für die Android-App Pederiva und Reitbrecht.
 
 ## Datenbankmodell/Architektur
 (Hier Bild einfügen)
