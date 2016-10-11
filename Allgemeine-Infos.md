@@ -10,3 +10,4 @@ Es wird drei Teilsysteme geben: Die Desktop-App, die Smartphone-App und die Date
 
 ## Datenbankmodell/Architektur
 (Hier Bild einfügen)
+![ERD](https://github.com/reitbrem/FitnessAppServer/blob/master/FitnessAppERD.PNG)
