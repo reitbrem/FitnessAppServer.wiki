@@ -9,5 +9,5 @@ Die Smartphone-App wird mit Java für das Betriebssystem Android und die Anwendu
 Es wird drei Teilsysteme geben: Die Desktop-App, die Smartphone-App und die Datenbank. Hauptverantwortliche für Datenbank und Desktop-Anwendung wird Burger und Klauss sein, für die Android-App Pederiva und Reitbrecht.
 
 ## Datenbankmodell/Architektur
-(Hier Bild einfügen)
+(Hier Datenbankmodell-Bild einfügen)
 ![ERD](https://github.com/reitbrem/FitnessAppServer/blob/master/FitnessAppERD.PNG)
